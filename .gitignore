@@ -1,0 +1,77 @@
+####################################
+# macOS
+####################################
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+####################################
+# Xcode
+####################################
+DerivedData/
+build/
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+####################################
+# Xcode UI / SwiftUI previews
+####################################
+*.xcuserstate
+*.xcuserdatad
+*.xcuserdat
+*.xcuserdatap
+*.xcuserdatad
+
+####################################
+# Swift Package Manager (SwiftUI padrão)
+####################################
+.build/
+Packages/
+Package.pins
+Package.resolved
+.swiftpm/
+
+####################################
+# Xcode Playgrounds
+####################################
+timeline.xctimeline
+playground.xcworkspace
+
+####################################
+# Logs
+####################################
+*.log
+
+####################################
+# Coverage / Tests
+####################################
+*.gcno
+*.gcda
+
+####################################
+# Environment / Secrets
+####################################
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision
+
+####################################
+# Archives
+####################################
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+####################################
+# Optional – Workspace
+####################################
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
